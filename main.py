@@ -7,7 +7,7 @@ No network, no secrets, nothing read from outside this repository.
 
 from pathlib import Path
 
-TRUTH = "People don't quit jobs over the work; they quit over one person they can't avoid."
+TRUTH = "No one actually likes small talk; we just never agreed on a polite way to skip it."
 
 
 def main() -> None:
